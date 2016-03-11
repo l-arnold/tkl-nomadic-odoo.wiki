@@ -1,5 +1,7 @@
 **Welcome to the tkl-nomadic-odoo wiki!**
-
+-------------
+Below Needs to be Updated.  Everything is much further along
+------------
 **Latest Build:**  
 tagged **TKL Odoo Beta 2**
 at Git marker c97e855da6f3444f0ea7d2746c8ffc55c117e31b
