@@ -1,11 +1,12 @@
 **Welcome to the tkl-nomadic-odoo wiki!**
 -------------
 
-Below Needs to be Updated.  Everything is much further along
+TurnkeyLinux Odoo App is now available and usable. 
 ------------
 **Latest Build:**  
 (Update to 2016)
 
+We are attempting to keep our "dev-new" (active master) and "master" (shadow master function) inline with TKL-Odoo Master.  Other branches here have been used for development and have interesting aspects to them, but are not "in use" per say.
 Active Master Branch is "dev-new"  
 "master" is a "shadow master", ie, active work is done in "dev-new" then merged into "master"
 
