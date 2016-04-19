@@ -1,7 +1,8 @@
 **Welcome to the tkl-nomadic-odoo wiki!**
 -------------
 
-TurnkeyLinux Odoo App is now available and usable. 
+TurnkeyLinux Odoo App is now available.
+https://www.turnkeylinux.org/odoo 
 ------------
 **Latest Build:**  
 (Update to 2016)
