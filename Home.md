@@ -1,15 +1,20 @@
 **Welcome to the tkl-nomadic-odoo wiki!**
 -------------
+
 Below Needs to be Updated.  Everything is much further along
 ------------
 **Latest Build:**  
-tagged **TKL Odoo Beta 2**
-at Git marker c97e855da6f3444f0ea7d2746c8ffc55c117e31b
+(Update to 2016)
 
-Tagged TKL Odoo Beta 1
-Test ISO available under files at:  https://sourceforge.net/projects/tklnomadicodoo
+Active Master Branch is "dev-new"  
+"master" is a "shadow master", ie, active work is done in "dev-new" then merged into "master"
+
+Additional OCA Modules visible in stale branch "dev-new1"
+Relatively easy to add Modules by issuing MKDIR Commands, updating openerp-server addon's folder and running Git Pulls into new folders (generally OCA Gits)
+(Will update this with better information, and start making a Multi-Page Wiki here)
 
 **List of Python Dependencies for Odoo**  9-1-15
+(verify current)
 
 **Module	Reference	Sequence	Source	Version**
 
