@@ -11,3 +11,5 @@ Web Consoles on your working Odoo System.
 
 Part of the WebConsole is also a "base Apache" Web Server which, in addition to quick tabs, has the prototype of a documentation system.  This can be used as needed for your operations.
 (Will check where it is now, and bring the files back available).  Ideally this would be a simple script to add.
+
+Additional Odoo Modules, particularly OCA (Odoo Community Association) Modules can be easily added using Git Clone commands.
