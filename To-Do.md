@@ -1,5 +1,7 @@
 In 10-Odoo Dependencies we should probably clean it up as referenced in the Forum:
 
+The following has been done:
+
 updated wkhtmltopdf download location
 Paul - Fri, 2015/08/14 - 23:20.
 
